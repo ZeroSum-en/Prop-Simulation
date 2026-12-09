@@ -22,3 +22,9 @@ This repository contains the vectorized NumPy Monte Carlo engine (`prop_simulati
 1. Install dependencies:
    ```bash
    pip install numpy pandas
+
+2. Run the simulator:
+   ```bash
+   python prop_simulation_v3.py
+Disclaimer
+For educational and statistical research purposes only. Not financial advice.
